@@ -19,8 +19,11 @@ npm install
 npm run dev      # puis ouvrir http://localhost:3000
 ```
 
-## Mise en ligne
-Pousser ce dossier sur GitHub, puis l’importer dans Vercel (gratuit) : le site est en ligne en quelques minutes.
+## Mise en ligne (Vercel, gratuit)
+1. Créer un compte sur vercel.com avec « Continue with GitHub ».
+2. « Add New… → Project », importer le dépôt `EVINY`.
+3. Laisser les réglages par défaut (Next.js est détecté) et cliquer sur « Deploy ».
+Chaque modification envoyée sur GitHub met ensuite le site à jour automatiquement.
 
 ## Étapes suivantes
 2. Comptes et rôles (Eviny / manager) avec Supabase
