@@ -66,7 +66,7 @@ export const site = {
     },
     others: [
       { key: "sante", stamp: "Santé", title: "Médecine & santé", text: "Interne, je parle santé avec justesse : tenues et matériel médical, applis d’étude, bien-être, prévention.", img: null as Img | null },
-      { key: "sport", stamp: "Sportswear", title: "Danse & sportswear", text: "Danseuse, je teste vos pièces en mouvement : try-on, chorégraphies produit, test confort.", img: { src: "/images/t7.jpg", alt: "Eviny en tenue de scène avec sa troupe de danse" } },
+      { key: "sport", stamp: "Sportswear", title: "Danse & sportswear", text: "Danseuse, je teste vos pièces en mouvement : try-on, chorégraphies produit, test confort.", img: { src: "/images/photo-p2.jpg", alt: "Eviny assise au sol, posture de danseuse" } },
       { key: "cheveux", stamp: "Cheveux", title: "Coiffure", text: "Coiffeuse, je montre le produit à l’œuvre : tresses, routines, avant / après.", img: { src: "/images/photo-p4.jpg", alt: "Eviny tient ses longues tresses" } },
     ],
   },
@@ -94,8 +94,8 @@ export const site = {
         { img: null, client: "[Vidéo à déposer]" }, { img: null, client: "[Vidéo à déposer]" },
       ] },
       { key: "Sportswear", title: "Danse et sportswear", items: [
-        { img: { src: "/images/t7.jpg", alt: "Eviny en tenue de scène" }, client: "[Nom du client]" },
         { img: { src: "/images/photo-p2.jpg", alt: "Eviny assise au sol, posture de danseuse" }, client: "[Nom du client]" },
+        { img: { src: "/images/photo-p1.jpg", alt: "Eviny souriante en studio, jean et débardeur blanc" }, client: "[Nom du client]" },
         { img: null, client: "[Vidéo à déposer]" }, { img: null, client: "[Vidéo à déposer]" },
       ] },
       { key: "Cheveux", title: "Coiffure et routines", items: [
