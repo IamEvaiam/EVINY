@@ -7,7 +7,8 @@ export type Img = { src: string; alt: string };
 export const site = {
   name: "Eviny",
   year: "2026",
-  email: "eviny.management@gmail.com",
+  email: "blooe.management@gmail.com",
+  management: "Blooe Society",
   socials: {
     instagram: { handle: "[@pseudo]", url: "" },
     tiktok: { handle: "[@pseudo]", url: "" },

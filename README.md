@@ -29,5 +29,5 @@ Chaque modification envoyée sur GitHub met ensuite le site à jour automatiquem
 2. Comptes et rôles (Eviny / manager) avec Supabase
 3. Éditeur « Modifier le site » : tout le dossier `content/` passe dans la base de données
 4. Dépôt de vidéos et photos, portfolio, Journal depuis l’espace admin
-5. Formulaire de contact enregistré + emails (eviny.management@gmail.com)
+5. Formulaire de contact enregistré + emails (blooe.management@gmail.com — Blooe Society)
 6. Stats synchronisées avec TikTok, Instagram et YouTube

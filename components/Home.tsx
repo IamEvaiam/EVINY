@@ -350,7 +350,11 @@ export function Footer({ s }: { s: Site }) {
         <Link href="/#contact">Contact</Link>
         <Link href="/mentions-legales">Mentions légales</Link>
       </nav>
-      <p style={{ fontSize: 12 }}>© {s.year} {s.name} · {s.hero.role}</p>
+      <p style={{ fontSize: 12, lineHeight: 1.6 }}>
+        © {s.year} {s.name} · {s.hero.role}
+        <br />
+        Management : <a href={`mailto:${s.email}`} style={{ padding: 0, fontWeight: 700 }}>{s.management}</a>
+      </p>
     </footer>
   );
 }
