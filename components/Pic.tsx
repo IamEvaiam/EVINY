@@ -10,7 +10,7 @@ export function Pic({ img, label, style, className = "", ecg, children }: {
     <div className={`round ${img ? "" : "placeholder"} ${className}`} style={{ position: "relative", ...style }}>
       {img ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img className="photo" src={img.src} alt={img.alt} loading="lazy" />
+        <img className="photo" src={img.src} alt={img.alt} loading="lazy" style={img.pos ? { objectPosition: img.pos } : undefined} />
       ) : (
         <>
           {ecg && <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}><Ecg /></div>}
@@ -27,7 +27,7 @@ export function Polaroid({ img, style, className = "" }: { img: Img | null; styl
     <div className={`polaroid abs ${className}`} style={style}>
       {img ? (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={img.src} alt={img.alt} loading="lazy" />
+        <img src={img.src} alt={img.alt} loading="lazy" style={img.pos ? { objectPosition: img.pos } : undefined} />
       ) : (
         <div className="placeholder" style={{ width: "100%", height: "100%" }} />
       )}

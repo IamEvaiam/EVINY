@@ -2,7 +2,8 @@
 // Étape 1 : modifié ici à la main. Étape 3 : ce fichier sera remplacé par la base de données
 // et l'éditeur « Modifier le site » de l'espace admin.
 
-export type Img = { src: string; alt: string };
+// pos : cadrage de la photo dans son cadre (ex. "50% 15%" pour garder le visage en haut)
+export type Img = { src: string; alt: string; pos?: string };
 
 export const site = {
   name: "Eviny",
@@ -10,8 +11,8 @@ export const site = {
   email: "blooe.management@gmail.com",
   management: "Blooe Society",
   socials: {
-    instagram: { handle: "[@pseudo]", url: "" },
-    tiktok: { handle: "[@pseudo]", url: "" },
+    instagram: { handle: "@justeviny", url: "https://www.instagram.com/justeviny/" },
+    tiktok: { handle: "@justeviny", url: "https://www.tiktok.com/@justeviny" },
     youtube: { handle: "[@pseudo]", url: "" },
   },
 
@@ -46,12 +47,12 @@ export const site = {
 
   follow: { line1: "Suivez-moi", line2: "en mouvement", line3: "partout où je vais" },
 
-  // Stats saisies à la main (étape 1). Synchronisées automatiquement à l’étape 6.
+  // Stats saisies à la main (étape 1, relevé Instagram de fin novembre 2026). Synchronisées automatiquement à l’étape 6.
   statsBand: [
-    { value: "[XX K]", label: "Abonnés Instagram" },
-    { value: "[XX K]", label: "Abonnés TikTok" },
-    { value: "[XX K]", label: "Abonnés YouTube" },
-    { value: "[XX] %", label: "Audience féminine" },
+    { value: "204 K", label: "Vues Instagram en 30 jours" },
+    { value: "60,5 K", label: "Vues sur un seul reel" },
+    { value: "1,7 K", label: "Abonnés Instagram" },
+    { value: "4 K", label: "Abonnés TikTok" },
   ],
 
   univers: {
@@ -65,9 +66,9 @@ export const site = {
       formats: "Room tours · Vlogs destination · Guides d’adresses · Packing",
     },
     others: [
-      { key: "sante", stamp: "Santé", title: "Médecine & santé", text: "Interne, je parle santé avec justesse : tenues et matériel médical, applis d’étude, bien-être, prévention.", img: null as Img | null },
-      { key: "sport", stamp: "Sportswear", title: "Danse & sportswear", text: "Danseuse, je teste vos pièces en mouvement : try-on, chorégraphies produit, test confort.", img: { src: "/images/photo-p2.jpg", alt: "Eviny assise au sol, posture de danseuse" } },
-      { key: "cheveux", stamp: "Cheveux", title: "Coiffure", text: "Coiffeuse, je montre le produit à l’œuvre : tresses, routines, avant / après.", img: { src: "/images/photo-p4.jpg", alt: "Eviny tient ses longues tresses" } },
+      { key: "sante", stamp: "Santé", title: "Médecine & santé", text: "Interne, je parle santé avec justesse : tenues et matériel médical, applis d’étude, bien-être, prévention.", img: { src: "/images/blouse-1.jpg", alt: "Eviny en tenue d’interne, stéthoscope autour du cou", pos: "50% 12%" } as Img | null },
+      { key: "sport", stamp: "Sportswear", title: "Danse & sportswear", text: "Danseuse, je teste vos pièces en mouvement : try-on, chorégraphies produit, test confort.", img: { src: "/images/photo-p2.jpg", alt: "Eviny assise au sol, posture de danseuse", pos: "50% 18%" } },
+      { key: "cheveux", stamp: "Cheveux", title: "Coiffure", text: "Coiffeuse, je montre le produit à l’œuvre : tresses, routines, avant / après.", img: { src: "/images/photo-p4.jpg", alt: "Eviny tient ses longues tresses", pos: "50% 12%" } },
     ],
   },
 
@@ -90,8 +91,10 @@ export const site = {
         { img: { src: "/images/t10.jpg", alt: "Baobab géant" }, client: "[Nom du client]" },
       ] },
       { key: "Santé", title: "Médecine, santé et bien-être", items: [
-        { img: null, client: "[Vidéo à déposer]" }, { img: null, client: "[Vidéo à déposer]" },
-        { img: null, client: "[Vidéo à déposer]" }, { img: null, client: "[Vidéo à déposer]" },
+        { img: { src: "/images/blouse-1.jpg", alt: "Eviny en tenue d’interne", pos: "50% 12%" }, client: "[Nom du client]" },
+        { img: { src: "/images/blouse-2.jpg", alt: "Eviny au téléphone, stéthoscope autour du cou", pos: "50% 20%" }, client: "[Nom du client]" },
+        { img: { src: "/images/blouse-3.jpg", alt: "Eviny souriante au téléphone aux urgences", pos: "50% 20%" }, client: "[Nom du client]" },
+        { img: null, client: "[Vidéo à déposer]" },
       ] },
       { key: "Sportswear", title: "Danse et sportswear", items: [
         { img: { src: "/images/photo-p2.jpg", alt: "Eviny assise au sol, posture de danseuse" }, client: "[Nom du client]" },
