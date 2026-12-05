@@ -66,7 +66,7 @@ export const site = {
       formats: "Room tours · Vlogs destination · Guides d’adresses · Packing",
     },
     others: [
-      { key: "sante", stamp: "Santé", title: "Médecine & santé", text: "Interne, je parle santé avec justesse : tenues et matériel médical, applis d’étude, bien-être, prévention.", img: { src: "/images/blouse-1.jpg", alt: "Eviny en tenue d’interne, stéthoscope autour du cou", pos: "50% 12%" } as Img | null },
+      { key: "sante", stamp: "Santé", title: "Médecine & santé", text: "Interne, je parle santé avec justesse : tenues et matériel médical, applis d’étude, bien-être, prévention.", img: { src: "/images/photos-blouse/blouse-1.jpg", alt: "Eviny en tenue d’interne, stéthoscope autour du cou", pos: "50% 12%" } as Img | null },
       { key: "sport", stamp: "Sportswear", title: "Danse & sportswear", text: "Danseuse, je teste vos pièces en mouvement : try-on, chorégraphies produit, test confort.", img: { src: "/images/photo-p2.jpg", alt: "Eviny assise au sol, posture de danseuse", pos: "50% 18%" } },
       { key: "cheveux", stamp: "Cheveux", title: "Coiffure", text: "Coiffeuse, je montre le produit à l’œuvre : tresses, routines, avant / après.", img: { src: "/images/photo-p4.jpg", alt: "Eviny tient ses longues tresses", pos: "50% 12%" } },
     ],
@@ -91,9 +91,9 @@ export const site = {
         { img: { src: "/images/t10.jpg", alt: "Baobab géant" }, client: "[Nom du client]" },
       ] },
       { key: "Santé", title: "Médecine, santé et bien-être", items: [
-        { img: { src: "/images/blouse-1.jpg", alt: "Eviny en tenue d’interne", pos: "50% 12%" }, client: "[Nom du client]" },
-        { img: { src: "/images/blouse-2.jpg", alt: "Eviny au téléphone, stéthoscope autour du cou", pos: "50% 20%" }, client: "[Nom du client]" },
-        { img: { src: "/images/blouse-3.jpg", alt: "Eviny souriante au téléphone aux urgences", pos: "50% 20%" }, client: "[Nom du client]" },
+        { img: { src: "/images/photos-blouse/blouse-1.jpg", alt: "Eviny en tenue d’interne", pos: "50% 12%" }, client: "[Nom du client]" },
+        { img: { src: "/images/photos-blouse/blouse-2.jpg", alt: "Eviny au téléphone, stéthoscope autour du cou", pos: "50% 20%" }, client: "[Nom du client]" },
+        { img: { src: "/images/photos-blouse/blouse-3.jpg", alt: "Eviny souriante au téléphone aux urgences", pos: "50% 20%" }, client: "[Nom du client]" },
         { img: null, client: "[Vidéo à déposer]" },
       ] },
       { key: "Sportswear", title: "Danse et sportswear", items: [

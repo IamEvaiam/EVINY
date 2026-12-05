@@ -46,7 +46,7 @@ export const articles: Article[] = [
     subtitle: "Journal d’une interne",
     readingTime: "[X] min",
     date: "[Date]",
-    cover: { src: "/images/blouse-2.jpg", alt: "Eviny en garde, au téléphone, stéthoscope autour du cou", pos: "50% 25%" },
+    cover: { src: "/images/photos-blouse/blouse-2.jpg", alt: "Eviny en garde, au téléphone, stéthoscope autour du cou", pos: "50% 25%" },
     excerpt: "[Article : routines de garde, astuces d’organisation, bien-être d’interne.]",
     intro: "[Chapeau : routines de garde, astuces d’organisation, bien-être d’interne.]",
     sections: [
